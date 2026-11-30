@@ -1,0 +1,21 @@
+# Keep the Unity project source; omit local builds, caches, and machine settings.
+/*
+!/.gitignore
+!/README.md
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+
+# Local and sensitive files within source folders.
+**/.DS_Store
+**/Thumbs.db
+**/*.keystore
+**/*.jks
+**/*.p12
+**/*.pfx
+**/*.pem
+**/*.key
+**/*.apk
+**/*.aab
+**/GoogleService-Info.plist
+**/google-services.json
